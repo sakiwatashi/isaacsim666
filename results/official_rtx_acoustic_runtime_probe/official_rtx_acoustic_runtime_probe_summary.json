@@ -1,0 +1,86 @@
+{
+  "direct_empty_frames": 3,
+  "direct_missing_frames": 0,
+  "direct_parse_errors": [],
+  "direct_poll_frames": 3,
+  "first_gmo_data": {
+    "amplitude_max": 4738.57568359375,
+    "amplitude_mean": 243.2531280517578,
+    "amplitude_min": 0.3174915611743927,
+    "amplitude_std": 812.4794311523438,
+    "frame": 0,
+    "num_elements": 640,
+    "timestamp_ns": 83333333,
+    "unique_channel_ids": [
+      0
+    ],
+    "unique_receiver_ids": [
+      0,
+      1
+    ],
+    "unique_transmitter_ids": [
+      0
+    ]
+  },
+  "first_gmo_source": "writer",
+  "frames_requested": 240,
+  "frames_seen_by_writer": 0,
+  "gui_mode": true,
+  "keep_open_seconds": 60.0,
+  "official_docs": [
+    "https://docs.isaacsim.omniverse.nvidia.com/latest/sensors/isaacsim_sensors_rtx_acoustic.html",
+    "https://docs.isaacsim.omniverse.nvidia.com/latest/migration_guides/isaac_sim_6_0/sensors_rtx_to_experimental_rtx.html",
+    "https://docs.isaacsim.omniverse.nvidia.com/latest/sensors/isaacsim_sensors_rtx_annotators.html"
+  ],
+  "output_stage": "/workspace/isaac_acoustic_research/scenes/rtx_acoustic_official_probe/minimal_official_acoustic_probe_gui.usda",
+  "pass": true,
+  "raw_samples": [
+    {
+      "device": "cpu",
+      "dtype": "<class 'warp._src.types.uint8'>",
+      "ndim": "1",
+      "python_type": "array",
+      "repr": "array(shape=(0,), dtype=uint8)",
+      "shape": "(0,)",
+      "size": "0",
+      "source": "direct"
+    },
+    {
+      "device": "cpu",
+      "dtype": "<class 'warp._src.types.uint8'>",
+      "ndim": "1",
+      "python_type": "array",
+      "repr": "array(shape=(0,), dtype=uint8)",
+      "shape": "(0,)",
+      "size": "0",
+      "source": "direct"
+    },
+    {
+      "device": "cpu",
+      "dtype": "<class 'warp._src.types.uint8'>",
+      "ndim": "1",
+      "python_type": "array",
+      "repr": "array(shape=(0,), dtype=uint8)",
+      "shape": "(0,)",
+      "size": "0",
+      "source": "direct"
+    }
+  ],
+  "render_product_path": "/Render/OmniverseKit/HydraTextures/rtx_sensor_17437965708740",
+  "sensor_api_schemas": [
+    "OmniSensorGenericAcousticWpmAPI",
+    "OmniSensorWpmAcousticSensorMountAPI:m001",
+    "OmniSensorWpmAcousticSensorMountAPI:m002",
+    "OmniSensorWpmAcousticRxGroupAPI:g001",
+    "OmniSensorAPI",
+    "OmniSensorEncryptionAPI",
+    "OmniSensorWpmAcousticFiringSeqAPI:seq001"
+  ],
+  "sensor_path": "/World/acoustic",
+  "sensor_prim_type": "OmniAcoustic",
+  "writer_calls": 1,
+  "writer_empty_frames": 0,
+  "writer_missing_gmo": 0,
+  "writer_missing_render_products": 0,
+  "writer_parse_errors": []
+}

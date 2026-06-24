@@ -1,0 +1,110 @@
+{
+  "attribute_values": {
+    "center_frequency_hz": 40000.0,
+    "mount_m001_position": "(0, 0, 0)",
+    "mount_m002_position": "(0.1, 0, 0)",
+    "rx_group_g001_indices": "[0, 1]",
+    "tick_rate": 20.0
+  },
+  "deactivated_debug_markers": [
+    "/World/ur10/Geometry/base_link/shoulder_link/upper_arm_link/forearm_link/wrist_1_link/wrist_2_link/wrist_3_link/ee_acoustic_sensor_body",
+    "/World/tool_frame_marker"
+  ],
+  "direct_empty_frames": 30,
+  "direct_missing_frames": 0,
+  "direct_parse_error_count": 0,
+  "direct_parse_errors": [],
+  "direct_parse_skipped_after_errors": 0,
+  "direct_poll_frames": 30,
+  "first_gmo_data": null,
+  "first_gmo_source": null,
+  "frames_requested": 30,
+  "frames_seen_by_writer": 0,
+  "gui_mode": false,
+  "input_scene": "/workspace/isaac_acoustic_research/scenes/ur10_ee_articulated_debug/ur10_ee_articulated_debug_1m.usda",
+  "keep_open_seconds": 0.0,
+  "max_direct_parse_errors": 3,
+  "max_runtime_seconds": 180.0,
+  "official_docs": [
+    "https://docs.isaacsim.omniverse.nvidia.com/latest/sensors/isaacsim_sensors_rtx_acoustic.html",
+    "https://docs.isaacsim.omniverse.nvidia.com/latest/migration_guides/isaac_sim_6_0/sensors_rtx_to_experimental_rtx.html",
+    "https://docs.isaacsim.omniverse.nvidia.com/latest/sensors/isaacsim_sensors_rtx_annotators.html"
+  ],
+  "orchestrator_wait_error": null,
+  "output_stage": "/workspace/isaac_acoustic_research/scenes/rtx_acoustic_official_smoke/ur10_official_acoustic_smoke.usda",
+  "parse_errors": [],
+  "pass": false,
+  "progress_interval": 10,
+  "raw_samples": [
+    {
+      "device": "cpu",
+      "dtype": "<class 'warp._src.types.uint8'>",
+      "ndim": "1",
+      "python_type": "array",
+      "repr": "array(shape=(0,), dtype=uint8)",
+      "shape": "(0,)",
+      "size": "0",
+      "source": "direct"
+    },
+    {
+      "device": "cpu",
+      "dtype": "<class 'warp._src.types.uint8'>",
+      "ndim": "1",
+      "python_type": "array",
+      "repr": "array(shape=(0,), dtype=uint8)",
+      "shape": "(0,)",
+      "size": "0",
+      "source": "direct"
+    },
+    {
+      "device": "cpu",
+      "dtype": "<class 'warp._src.types.uint8'>",
+      "ndim": "1",
+      "python_type": "array",
+      "repr": "array(shape=(0,), dtype=uint8)",
+      "shape": "(0,)",
+      "size": "0",
+      "source": "direct"
+    }
+  ],
+  "raw_zero_length_frames": 30,
+  "render_product_path": "/Render/OmniverseKit/HydraTextures/rtx_sensor_16541865369133",
+  "runtime_collection": "AcousticSensor(annotators=['generic-model-output'], render_vars=['GenericModelOutput']) + attach_writer",
+  "sensor_api_schemas": [
+    "OmniSensorGenericAcousticWpmAPI",
+    "OmniSensorWpmAcousticSensorMountAPI:m001",
+    "OmniSensorWpmAcousticSensorMountAPI:m002",
+    "OmniSensorWpmAcousticRxGroupAPI:g001",
+    "OmniSensorAPI",
+    "OmniSensorEncryptionAPI",
+    "OmniSensorWpmAcousticFiringSeqAPI:seq001"
+  ],
+  "sensor_local_offset_m": [
+    0.08,
+    0.0,
+    0.0
+  ],
+  "sensor_path": "/World/ur10/Geometry/base_link/shoulder_link/upper_arm_link/forearm_link/wrist_1_link/wrist_2_link/wrist_3_link/official_rtx_acoustic",
+  "sensor_prim_type": "OmniAcoustic",
+  "sensor_world_position_m": [
+    1.199183850086793,
+    1.7380025495185847,
+    0.5692751340885356
+  ],
+  "timed_out": false,
+  "tool_forward_vector": [
+    0.005511251552213929,
+    0.9947085245132393,
+    -0.10258936283564157
+  ],
+  "tool_link_candidate": "/World/ur10/Geometry/base_link/shoulder_link/upper_arm_link/forearm_link/wrist_1_link/wrist_2_link/wrist_3_link",
+  "tool_position_m": [
+    1.1987429499626159,
+    1.6584258675575256,
+    0.577482283115387
+  ],
+  "writer_calls": 0,
+  "writer_empty_frames": 0,
+  "writer_missing_gmo": 0,
+  "writer_missing_render_products": 0
+}

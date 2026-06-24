@@ -1,0 +1,30 @@
+# Python and local tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+venvs/
+
+# Isaac Sim / Omniverse runtime state
+ov-cache/
+kit-cache/
+logs/
+*.log
+
+# Generated experiment artifacts
+outputs/
+scenes/
+
+# Large or vendored local assets
+assets/
+isaac-sim-docker/
+
+# Local machine/editor files
+.env
+.env.*
+.DS_Store
+*.swp
+*.swo
